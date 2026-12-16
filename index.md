@@ -1,6 +1,5 @@
 ---
 layout: page
-title: Home
 ---
 
 Relevant Links: [LinkedIn]({{ "https://www.linkedin.com/in/enricobellino/"}}), [Github]({{ "https://www.github.com/enricobellino"}}). <br>
