@@ -3,7 +3,7 @@ email: enrico.bellino@unito.it
 description: |-
   PhD student in Modeling and Data Science, 
   Department of Mathematics “G. Peano”, University of Turin.
-theme: minima
+theme: jekyll-theme-cayman #minima
 header_pages:
   - publications.md
   - teaching.md
