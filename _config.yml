@@ -1,5 +1,13 @@
 title: Enrico Bellino
-description: PhD student
+email: enrico.bellino@unito.it
+description: > # this means to ignore newlines until "baseurl:"
+  PhD student in Modeling and Data Science at the Department of Mathematics “Giuseppe Peano”, University of Turin.
+
+baseurl: "/" # the subpath of your site, e.g. /blog/
+url: "https://mishalassif.github.io" # the base hostname & protocol for your site
+gems:
+  - jekyll-sitemap
+
 theme: minima
 header_pages:
   - publications.md
