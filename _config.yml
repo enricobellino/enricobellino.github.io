@@ -11,4 +11,3 @@ plugins:
 header_pages:
   - publications.md
   - teaching.md
-  - conferences.md
