@@ -1,0 +1,7 @@
+title: Enrico Bellino
+description: PhD student
+theme: minima
+header_pages:
+  - publications.md
+  - teaching.md
+  - conferences.md
