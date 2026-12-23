@@ -24,18 +24,18 @@ permalink: /education/
 <h2>Research and professional experience</h2>
 
 <div class="entry">
-<span class="when">Feb - May 2026</span>
+<span class="when">Spring 2026</span>
 <div><strong>Research fellowship (3 months)</strong><br>Department of Computer Science, University of Turin<br>Design, testing and running multidisciplinary (mathematics and computer science) activities for primary school pupils, within the Diderot project of the CRT Foundation, line 12 “La Crittografia? è un gioco” (“Cryptography? It is a game”).</div>
 </div>
 
 <div class="entry">
 <span class="when">2019 - present</span>
-<div><strong>Journalist</strong><br>Registered with the Piedmont Order of Journalists</div>
+<div><strong>Journalist (pubblicista)</strong><br>Registered with the Piedmont Order of Journalists</div>
 </div>
 
 <div class="entry">
 <span class="when">2019</span>
-<div><strong>Identification of two variable stars</strong><br>AAVSO (American Association of Variable Star Observers), VSX catalogue<br>Identified and registered the stars P-Vassar\_V22 and P-Vassar\_V23 as part of a PCTO project with Roberto Bonamico, Osservatorio BSA, Savigliano, Italy. <br><a href="https://vsx.aavso.org/index.php?view=detail.top\&amp;oid=612058">P-Vassar\_V22</a> · <a href="https://vsx.aavso.org/index.php?view=detail.top\&amp;oid=612065">P-Vassar\_V23</a></div>
+<div><strong>Identification of two variable stars</strong><br>AAVSO (American Association of Variable Star Observers), VSX catalogue<br>Identified and registered the stars P-Vassar_V22 and P-Vassar_V23 as part of a PCTO project with Roberto Bonamico, Osservatorio BSA, Savigliano, Italy. <br><a href="https://vsx.aavso.org/index.php?view=detail.top\&amp;oid=612058">P-Vassar_V22</a> · <a href="https://vsx.aavso.org/index.php?view=detail.top\&amp;oid=612065">P-Vassar_V23</a></div>
 </div>
 
 <h2>Other training experiences</h2>
