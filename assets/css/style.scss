@@ -1,0 +1,35 @@
+---
+---
+
+@import 'jekyll-theme-cayman';
+
+/* Thin top bar */
+.page-header.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+}
+
+.topbar a { color: #fff; }
+.site-name { font-size: 1.25rem; font-weight: bold; }
+#site-nav a { margin-left: 1.5rem; }
+.menu-toggle { display: none; }
+
+/* Phone: collapsible menu */
+@media (max-width: 42em) {
+  .menu-toggle {
+    display: block;
+    padding: 0 0.25rem;
+    font-size: 1.5rem;
+    color: #fff;
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  #site-nav { display: none; width: 100%; text-align: left; }
+  #site-nav.open { display: block; }
+  #site-nav a { display: block; margin: 0; padding: 0.6rem 0; }
+}
