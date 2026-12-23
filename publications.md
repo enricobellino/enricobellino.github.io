@@ -4,21 +4,6 @@ title: Publications
 permalink: /publications/
 ---
 
-## Publications
+<h2>Publications</h2>
 
-List of publications.
-
-
-
-<!--
----
-layout: page
-title: Publications
-permalink: /publications/
----
-
-Articoli e preprint
-[Autori], [Titolo], [rivista o arXiv], [anno]. Link
-Tesi
-[Titolo], tesi di laurea magistrale, [università], [anno].
--->
+<p>No publications yet.</p>

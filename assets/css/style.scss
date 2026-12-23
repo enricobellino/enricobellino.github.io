@@ -1,0 +1,64 @@
+---
+---
+
+@import 'jekyll-theme-cayman';
+
+/* Colours */
+:root { --bg: #fff; --text: #38342b; --head: #6e5000; --link: #855f00; --line: #e4dcc6; --bar1: #6e5000; --bar2: #9a7000; --accent: #f2a900; }
+:root[data-theme="dark"] { --bg: #14191d; --text: #ddd8ca; --head: #f2b824; --link: #e3bd63; --line: #3b362a; --bar1: #3f2f04; --bar2: #6a4e05; color-scheme: dark; }
+
+/* Base: footer stays at the bottom */
+body {
+  display: flex; flex-direction: column;
+  min-height: 100vh; min-height: 100dvh;
+  background: var(--bg); color: var(--text); line-height: 1.65;
+}
+body, .main-content h1, .main-content h2, .main-content h3 { font-family: "Atkinson Hyperlegible Next", sans-serif; }
+.main-content { flex: 1 0 auto; width: 100%; padding-top: 4rem; }
+.main-content a { color: var(--link); }
+.main-content h1, .main-content h2, .main-content h3 { color: var(--head); }
+.site-footer { margin: 0; padding: 1.5rem 1rem; border-color: var(--line); text-align: center; font-size: 0.9rem; }
+
+/* Top bar */
+.page-header.topbar {
+  display: flex; flex-wrap: wrap; align-items: center;
+  padding: 1.2rem 1.8rem;
+  background-image: linear-gradient(120deg, var(--bar1), var(--bar2));
+}
+.topbar a { color: #fff; }
+.site-name { font-size: 1.35rem; font-weight: bold; margin-right: auto; }
+#site-nav a { margin-right: 1.5rem; }
+.tools button { padding: 0 0.4rem; font-size: 1.4rem; color: #fff; background: none; border: 0; cursor: pointer; }
+.menu-toggle { display: none; }
+
+/* Home */
+.hero { display: flex; align-items: center; gap: 2rem; margin-bottom: 3rem; }
+.hero h1 { margin-top: 0; font-size: 3rem; font-weight: 700; line-height: 1.1; }
+.hero img { width: 200px; height: 200px; flex: none; object-fit: cover; border-radius: 50%; }
+.contacts { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.3rem; }
+.contacts a { padding: 0.4rem 0.8rem; border: 1px solid var(--line); border-radius: 0.3rem; }
+.contacts a:hover { border-color: var(--accent); }
+
+/* Dated entries (Education, Teaching, News) */
+.entry { display: grid; grid-template-columns: 7rem 1fr; gap: 1.5rem; padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
+.entry > div { min-width: 0; }
+.entry h3 { margin-top: 0; }
+.entry img, .entry video { max-width: 100%; height: auto; }
+.when { color: var(--head); font-weight: 600; }
+
+/* Contacts page: icons in the left margin */
+.info p { position: relative; padding-left: 2.2rem; }
+.info .side { position: absolute; left: 0; top: 0.4em; width: 1.2rem; text-align: center; }
+
+/* Phone */
+@media (max-width: 42em) {
+  .menu-toggle { display: inline; }
+  #site-nav { display: none; order: 1; width: 100%; text-align: left; }
+  #site-nav.open { display: block; }
+  #site-nav a { display: block; margin: 0; padding: 0.6rem 0; }
+  .main-content { padding-top: 2rem; }
+  .hero { flex-direction: column-reverse; align-items: flex-start; }
+  .hero h1 { font-size: 2.2rem; }
+  .hero img { width: 150px; height: 150px; }
+  .entry { grid-template-columns: 1fr; gap: 0.3rem; }
+}
